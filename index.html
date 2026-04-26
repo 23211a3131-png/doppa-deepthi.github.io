@@ -1,1 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doppa Deepthi | Pharma-Tech Professional</title>
+    <style>
+        :root {
+            --primary: #2b6cb0;
+            --secondary: #e2e8f0;
+            --text-dark: #2d3748;
+            --text-light: #718096;
+            --bg-color: #f7fafc;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 1rem auto;
+            font-weight: 300;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+        section {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+        .skills-list, .cert-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        .skills-list li, .cert-list li {
+            background: var(--secondary);
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            margin: 0.2rem;
+            font-size: 0.9rem;
+        }
+        .project-title {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        .tech-stack {
+            font-style: italic;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: var(--text-dark);
+            color: white;
+        }
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        @media (max-width: 600px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
 
+    <header>
+        <h1>Doppa Deepthi</h1>
+        <p>Aspiring pharma-tech professional with expertise in software development, data analysis, and AI. Dedicated to designing technology-driven solutions for drug research and digital healthcare.</p>
+        <p>Sangareddy, Telangana | 23211a3131@bvrit.ac.in | +91 9959099244</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="education">
+            <h2>Education</h2>
+            <div class="grid-2">
+                <div>
+                    <strong>B.Tech (PHE) / CSE (AI & ML) [Minor]</strong><br>
+                    B. V. Raju Institute of Technology<br>
+                    <span class="tech-stack">2023 - 2027 | CGPA: 8.44</span>
+                </div>
+                <div>
+                    <strong>Intermediate</strong><br>
+                    Sri Chaitanya Junior Kalasala<br>
+                    <span class="tech-stack">2020 - 2022 | 98.2%</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical & Domain Skills</h2>
+            <ul class="skills-list">
+                <li>Python</li>
+                <li>SQL</li>
+                <li>GenAI</li>
+                <li>C</li>
+                <li>HTML / CSS</li>
+                <li>JavaScript</li>
+                <li>Pandas & NumPy</li>
+                <li>Scikit-learn</li>
+                <li>Human Anatomy & Physiology</li>
+                <li>Pharmacology</li>
+                <li>Quality Assurance & Control</li>
+                <li>Regulatory Affairs</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Key Projects</h2>
+            <div class="project">
+                <span class="project-title">Adverse Drug Reaction Database for Rheumatoid Arthritis</span><br>
+                <span class="tech-stack">Python, JavaScript, Scikit-learn, Pandas, NumPy</span>
+                <ul>
+                    <li>Developed a platform featuring a drug interaction checker to alert users about potential risks when combining multiple medications.</li>
+                    <li>Integrated AI-driven severity prediction models to assist patients and healthcare professionals in assessing the likelihood and seriousness of specific ADRs.</li>
+                    <li>Designed to serve as a valuable tool for researchers and healthcare providers to improve the monitoring of drug safety.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="achievements">
+            <h2>Certifications & Activities</h2>
+            <div class="grid-2">
+                <div>
+                    <strong>Certifications</strong>
+                    <ul class="cert-list">
+                        <li>The Joy of Computing using Python (NPTEL)</li>
+                        <li>Cloud Computing (NPTEL)</li>
+                        <li>Generative AI Workshop (IIT)</li>
+                        <li>Industry 4.0 STTP (Chem Dept)</li>
+                        <li>NXT Wave Full Stack Course</li>
+                    </ul>
+                </div>
+                <div>
+                    <strong>Leadership & Co-curricular</strong>
+                    <ul>
+                        <li>Selected for Smart India Hackathon '25 (Inclusive learning assistant for differently-abled students).</li>
+                        <li>Organizing Committee Member, Induction Program 2024.</li>
+                        <li>Member of PRANATHI (Robotics & Automation in Pharmacy).</li>
+                        <li>School President at Sanghamitra High School.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Let's connect!</p>
+        <p>
+            <a href="https://linkedin.com" target="_blank" style="color: #63b3ed;">LinkedIn</a> | 
+            <a href="https://github.com" target="_blank" style="color: #63b3ed;">GitHub</a>
+        </p>
+        <p><small>&copy; 2024 Doppa Deepthi. All rights reserved.</small></p>
+    </footer>
+
+</body>
+</html>
